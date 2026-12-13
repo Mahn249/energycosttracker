@@ -57,13 +57,12 @@ class EnergyCostTrackerCard extends HTMLElement {
     this._render();
   }
 
-  getConfigElement() {
+  static getConfigElement() {
     return document.createElement("energycosttracker-card-editor");
   }
 
-  getStubConfig() {
+  static getStubConfig() {
     return {
-      type: "custom:energycosttracker-card",
       collection_key: "energy_dashboard",
       width: 100,
       under_budget_color: "#03a9f4",
